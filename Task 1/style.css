@@ -1,0 +1,124 @@
+/* BODY */
+body {
+    background-color: #d9d9d9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* MAIN CONTAINER */
+.main {
+    width: 80%;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+/* TOP SECTION */
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+/* ABOUT */
+.about {
+    width: 70%;
+    background-color: #dff6ff;
+    padding: 20px;
+    border-radius: 15px;
+    line-height: 1.8;
+}
+
+.about h1 {
+    margin-top: 0;
+    color: #003366;
+}
+
+/* PHOTO */
+.photo {
+    text-align: center;
+}
+
+.photo img {
+    width: 170px;
+    height: 190px;
+    border-radius: 15px;
+    border: 4px solid #0099cc;
+    object-fit: cover;
+}
+
+.photo h3 {
+    margin-top: 10px;
+}
+
+/* MIDDLE SECTION */
+.middle {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+/* BOXES */
+.box {
+    width: 45%;
+    background-color: #dff6ff;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.box h2 {
+    color: #003366;
+}
+
+/* WEBSITE SECTION */
+.website {
+    background-color: #dff6ff;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 40px;
+}
+
+.website h2 {
+    color: #003366;
+}
+
+/* QUALIFICATION TITLE */
+.qual {
+    margin-top: 40px;
+    background-color: #0099cc;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    width: fit-content;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #0099cc;
+    color: white;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 12px;
+    text-align: center;
+}
+
+/* DATE TIME */
+#datetime {
+    margin-top: 25px;
+    font-weight: bold;
+    text-align: center;
+}
